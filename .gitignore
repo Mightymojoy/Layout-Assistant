@@ -1,0 +1,10 @@
+# API Key 配置文件（含敏感信息，勿提交）
+config.json
+
+# Node.js
+node_modules/
+npm-debug.log*
+
+# 系统文件
+.DS_Store
+Thumbs.db
